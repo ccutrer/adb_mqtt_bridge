@@ -9,13 +9,14 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    byebug (9.1.0)
     dnssd (3.0.1)
     homie-mqtt (1.6.3)
       mqtt-ccutrer (~> 1.0, >= 1.0.3)
       ruby2_keywords (~> 0.0.5)
-    mqtt-ccutrer (1.0.3)
-    rake (13.0.6)
+    logger (1.7.0)
+    mqtt-ccutrer (1.1.0)
+      logger (~> 1.7)
+    rake (13.3.1)
     ruby2_keywords (0.0.5)
     slop (4.9.2)
 
@@ -24,7 +25,6 @@ PLATFORMS
 
 DEPENDENCIES
   adb_mqtt_bridge!
-  byebug (~> 9.0)
   rake (~> 13.0)
 
 BUNDLED WITH
