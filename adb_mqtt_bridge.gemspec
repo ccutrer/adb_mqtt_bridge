@@ -13,6 +13,8 @@ Gem::Specification.new do |s|
   s.executables = ['adb_mqtt_bridge']
   s.files = Dir["{bin,lib}/**/*"]
 
+  s.required_ruby_version = ">= 3.3"
+
   s.add_dependency 'homie-mqtt', "~> 1.3"
   s.add_dependency 'dnssd', "~> 3.0"
   s.add_dependency 'slop', "~> 4.8"

@@ -9,16 +9,18 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    dnssd (3.0.1)
-    homie-mqtt (1.6.3)
+    dnssd (3.0.2)
+    homie-mqtt (1.9.0)
       mqtt-ccutrer (~> 1.0, >= 1.0.3)
       ruby2_keywords (~> 0.0.5)
     logger (1.7.0)
-    mqtt-ccutrer (1.1.0)
+    mqtt-ccutrer (1.1.2)
       logger (~> 1.7)
-    rake (13.3.1)
+      uri (>= 0.13.1, < 2.0.a)
+    rake (13.4.2)
     ruby2_keywords (0.0.5)
-    slop (4.9.2)
+    slop (4.10.1)
+    uri (1.1.2)
 
 PLATFORMS
   ruby
@@ -27,5 +29,17 @@ DEPENDENCIES
   adb_mqtt_bridge!
   rake (~> 13.0)
 
+CHECKSUMS
+  adb_mqtt_bridge (1.0.0)
+  bundler (4.1.1) sha256=7a76aebebc2e476cbc1e11314200d7fe83c7398d6930f1d048e4d3dd2d0e93e3
+  dnssd (3.0.2) sha256=f995fc148432df3d1c9dcecc4c4bb5b5fec824717adfdb00f160b10a514e2a85
+  homie-mqtt (1.9.0) sha256=e5cbad335f412fd664153e169d2818a99c2232392b34bd02ef52d3293c78e7b2
+  logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
+  mqtt-ccutrer (1.1.2) sha256=dbe8bd75f647c83a871c4a501f2f953d62603479f1ce46f6480568b2cd6c4458
+  rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
+  ruby2_keywords (0.0.5) sha256=ffd13740c573b7301cf7a2e61fc857b2a8e3d3aff32545d6f8300d8bae10e3ef
+  slop (4.10.1) sha256=844322b5ffcf17ed4815fdb173b04a20dd82b4fd93e3744c88c8fafea696d9c7
+  uri (1.1.2) sha256=89292e98eabbef6248b0a0ed5e7e398e152f83f17560023a6d94a7f492b169fb
+
 BUNDLED WITH
-   2.1.4
+  4.1.1
